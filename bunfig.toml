@@ -53,4 +53,13 @@ minimumReleaseAgeExcludes = [
   "@voidzero-dev/vite-plus-win32-x64-msvc",
   "oxfmt",
   "oxlint",
-  "vite-plus",]
+  "vite-plus",
+  "tsrs",
+  "@tsrs/darwin-arm64",
+  "@tsrs/darwin-x64",
+  "@tsrs/linux-arm64-gnu",
+  "@tsrs/linux-arm64-musl",
+  "@tsrs/linux-x64-gnu",
+  "@tsrs/linux-x64-musl",
+  "@tsrs/win32-arm64",
+  "@tsrs/win32-x64",]

@@ -2,7 +2,7 @@
 linker = "isolated"
 minimumReleaseAge = 259200
 # ecosystem-ci smoke test: Vite+ pins the preview build and toolchain packages published inside the window
-minimumReleaseAgeExcludes = [
+minimumReleaseAgeExcludes = ["vitest", "@vitest/browser", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/coverage-v8", "@vitest/coverage-istanbul", "@vitest/mocker", "@vitest/pretty-format", "@vitest/snapshot", "@vitest/spy", "@vitest/ui", "@vitest/utils", "@vitest/web-worker", "@vitest/browser-webdriverio", 
   "@oxfmt/binding-android-arm-eabi",
   "@oxfmt/binding-android-arm64",
   "@oxfmt/binding-darwin-arm64",
